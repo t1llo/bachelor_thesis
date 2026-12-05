@@ -1,0 +1,11 @@
+
+# Secrets: never commit keys, keystores, signing material or env files
+*.jks
+*.keystore
+*.p12
+*.p8
+key.properties
+.env
+.env.*
+*.key
+!.env.example
